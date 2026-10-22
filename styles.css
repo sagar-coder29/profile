@@ -1020,3 +1020,82 @@ html.can-anim [data-reveal].in{
   .pulse::after{ animation:none; display:none; }
   html.can-anim [data-reveal]{ opacity:1; transform:none; }
 }
+
+/* ═══════════════════════════════════════════════════════════
+   TRADES INDEX — hiremate service categories
+   card grid · stagger reveal · hover-invert per accent
+   ═══════════════════════════════════════════════════════════ */
+.trades{
+  margin-top:26px;
+  border:1px solid var(--line);
+  background:var(--surface);
+  padding:22px 22px 24px;
+}
+.trades__head{
+  display:flex; flex-wrap:wrap; align-items:baseline;
+  justify-content:space-between; gap:8px 16px;
+  margin-bottom:18px;
+}
+.trades__label{ color:var(--text); }
+.trades__sub{ color:var(--muted); }
+.trades__grid{
+  display:grid;
+  grid-template-columns:repeat(4, 1fr);
+  gap:10px;
+}
+.tcard{
+  display:flex; flex-direction:column; gap:10px;
+  padding:16px;
+  position:relative;
+  background:var(--bg);
+  border:1px solid var(--line);
+  transition:transform 220ms var(--ease-swift),
+             background 220ms var(--ease-swift),
+             border-color 220ms var(--ease-swift);
+}
+.tcard__ico{
+  font-size:1.7rem; line-height:1;
+  transition:transform 220ms var(--ease-swift);
+  transform-origin:bottom left;
+}
+.tcard__num{
+  display:block;
+  color:var(--ta, var(--accent));
+  font-size:0.62rem;
+}
+.tcard__name{
+  font-size:0.95rem; font-weight:700;
+  text-transform:uppercase; letter-spacing:0.02em;
+  margin-top:2px;
+}
+.tcard__meta{
+  color:var(--muted);
+  font-family:'JetBrains Mono', ui-monospace, monospace;
+  font-size:0.72rem; letter-spacing:0.04em; text-transform:lowercase;
+}
+@media (hover:hover) and (pointer:fine){
+  .tcard:hover{
+    background:var(--ta, var(--accent));
+    border-color:var(--ta, var(--accent));
+    transform:scale(1.05);
+    z-index:2;
+  }
+  .tcard:hover .tcard__name{ color:var(--accent-ink); }
+  .tcard:hover .tcard__meta{ color:rgba(10,10,11,0.65); }
+  .tcard:hover .tcard__num{ color:rgba(10,10,11,0.7); }
+  .tcard:hover .tcard__ico{ transform:scale(1.18) rotate(-6deg); }
+}
+@media (max-width:1024px){
+  .trades__grid{ grid-template-columns:repeat(2, 1fr); }
+}
+@media (max-width:860px){
+  .trades{ padding:18px 16px 20px; }
+}
+@media (max-width:520px){
+  .trades__grid{ grid-template-columns:1fr; }
+  .trades__head{ flex-direction:column; align-items:flex-start; }
+}
+@media (prefers-reduced-motion: reduce){
+  .tcard, .tcard__ico{ transition:none; }
+  .tcard:hover{ transform:none; }
+}
