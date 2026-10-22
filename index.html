@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sagar Kumar Jha — AI/ML & Full-Stack Developer</title>
+  <meta name="description" content="Sagar Kumar Jha — 19, B.Tech AI & ML at ADGIPS Delhi. Solo builder: Django products, ML models and hands that ship. Open to paid IT internships.">
+  <meta name="theme-color" content="#0A0A0B">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23C8FF00'/%3E%3Cpath d='M58 8 L26 56 H46 L40 92 L76 44 H52 Z' fill='%230A0A0B'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <!-- structural chrome -->
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+  <div class="rails" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__ring"></span><span class="cursor__dot"></span></div>
+
+  <!-- nav -->
+  <header class="nav">
+    <a class="nav__logo" href="#top" aria-label="Back to top">SKJ<span>.</span></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#stack">Stack</a>
+      <a href="#work">Work</a>
+      <a href="#stats">Stats</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__meta">
+      <span class="clock mono" aria-label="Local time in IST"><span data-clock>--:--:--</span>&nbsp;IST</span>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- mobile menu -->
+  <div class="mmenu" id="mobileMenu" aria-hidden="true">
+    <nav class="mmenu__links" aria-label="Mobile">
+      <a href="#about" style="--i:0">About</a>
+      <a href="#stack" style="--i:1">Stack</a>
+      <a href="#work" style="--i:2">Work</a>
+      <a href="#stats" style="--i:3">Stats</a>
+      <a href="#contact" style="--i:4">Contact</a>
+    </nav>
+    <a class="mmenu__gh mono" href="https://github.com/sagar-coder29" target="_blank" rel="noreferrer">GITHUB ↗ SAGAR-CODER29</a>
+  </div>
+
+  <main>
+    <!-- ─── HERO ─────────────────────────────────────────── -->
+    <section class="hero">
+      <span class="corner corner--tl mono" aria-hidden="true">+</span>
+      <span class="corner corner--tr mono" aria-hidden="true">+</span>
+      <span class="corner corner--bl mono" aria-hidden="true">+</span>
+      <span class="corner corner--br mono" aria-hidden="true">+</span>
+      <div class="hero__fx" aria-hidden="true">
+        <span class="scanline"></span>
+        <img class="float-ico float-ico--1" src="https://cdn.simpleicons.org/python" alt="" loading="lazy">
+        <img class="float-ico float-ico--2" src="https://cdn.simpleicons.org/django" alt="" loading="lazy">
+        <img class="float-ico float-ico--3" src="https://cdn.simpleicons.org/pytorch" alt="" loading="lazy">
+        <img class="float-ico float-ico--4" src="https://cdn.simpleicons.org/scikitlearn" alt="" loading="lazy">
+        <img class="float-ico float-ico--5" src="https://cdn.simpleicons.org/docker" alt="" loading="lazy">
+      </div>
+      <div class="container hero__grid">
+        <div class="hero__chips" style="--i:0" data-boot>
+          <span class="hero__status mono"><span class="pulse"></span>OPEN TO WORK — INTERNSHIP</span>
+          <span class="hero__status hero__status--ai mono"><span class="spark" aria-hidden="true">✦</span>AI-POWERED BUILD — HUMAN × MACHINE</span>
+        </div>
+
+        <div class="hero__boot mono" style="--i:1" data-boot>
+          <span>$ whoami — sagar_coder29</span>
+          <span>$ ai_pair — opencode · always in the loop</span>
+          <span>$ status — 19 · b.tech ai/ml · adgips (ggsipu) · sem 3</span>
+          <span>$ location — faridabad, haryana, in</span>
+          <span>$ role — <span id="typed" data-roles='["ai-first builder","ai/ml student","django developer","solo builder","problem solver"]'>ai-first builder</span><i class="typed-caret" aria-hidden="true"></i></span>
+        </div>
+
+        <h1 class="hero__title" aria-label="Sagar Kumar Jha">
+          <span class="hero__row hero__row--fill" id="nameFill" aria-hidden="true">
+            <span class="l" style="--i:0" data-c="S">S</span><span class="l" style="--i:1" data-c="A">A</span><span class="l" style="--i:2" data-c="G">G</span><span class="l" style="--i:3" data-c="A">A</span><span class="l" style="--i:4" data-c="R">R</span>
+          </span>
+          <span class="hero__row hero__row--outline" aria-hidden="true">
+            <span class="l" style="--i:5" data-c="K">K</span><span class="l" style="--i:6" data-c="U">U</span><span class="l" style="--i:7" data-c="M">M</span><span class="l" style="--i:8" data-c="A">A</span><span class="l" style="--i:9" data-c="R">R</span><span class="l l--sp">&nbsp;</span><span class="l" style="--i:10" data-c="J">J</span><span class="l" style="--i:11" data-c="H">H</span><span class="l" style="--i:12" data-c="A">A</span><span class="l hero__star" style="--i:13">✳</span>
+          </span>
+        </h1>
+
+        <div class="hero__foot">
+          <p class="hero__sub" style="--i:2" data-boot>B.Tech AI & ML at ADGIPS Delhi — building real products with Django, scikit-learn and PyTorch. If you've got something exciting on your plate and think I can add value, let's talk.</p>
+          <div class="hero__cta" style="--i:3" data-boot>
+            <a class="btn btn--solid" href="#work">View projects
+              <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h9M8 4l4 4-4 4"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="https://github.com/sagar-coder29" target="_blank" rel="noreferrer">GitHub
+              <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12L12 4M6 4h6v6"/></svg>
+            </a>
+          </div>
+          <span class="hero__geo mono" style="--i:4" data-boot>28.4087° N — 77.3178° E / FARIDABAD · NCR</span>
+        </div>
+      </div>
+      <a class="hero__scroll mono" href="#about" style="--i:5" data-boot>[ SCROLL — 01 ]</a>
+    </section>
+
+    <!-- ─── MARQUEE ──────────────────────────────────────── -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>Python</span><i>✦</i><span>Django</span><i>✦</i><span>scikit-learn</span><i>✦</i><span>PyTorch</span><i>✦</i><span>NumPy</span><i>✦</i><span>Pandas</span><i>✦</i><span>SQL</span><i>✦</i><span>HTML/CSS/JS</span><i>✦</i><span>Python</span><i>✦</i><span>Django</span><i>✦</i><span>scikit-learn</span><i>✦</i><span>PyTorch</span><i>✦</i><span>NumPy</span><i>✦</i><span>Pandas</span><i>✦</i><span>SQL</span><i>✦</i><span>HTML/CSS/JS</span><i>✦</i>
+        </div>
+        <div class="marquee__group">
+          <span>Python</span><i>✦</i><span>Django</span><i>✦</i><span>scikit-learn</span><i>✦</i><span>PyTorch</span><i>✦</i><span>NumPy</span><i>✦</i><span>Pandas</span><i>✦</i><span>SQL</span><i>✦</i><span>HTML/CSS/JS</span><i>✦</i><span>Python</span><i>✦</i><span>Django</span><i>✦</i><span>scikit-learn</span><i>✦</i><span>PyTorch</span><i>✦</i><span>NumPy</span><i>✦</i><span>Pandas</span><i>✦</i><span>SQL</span><i>✦</i><span>HTML/CSS/JS</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── 01 ABOUT ─────────────────────────────────────── -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="shead" data-reveal>
+          <span class="shead__ghost" aria-hidden="true">01</span>
+          <span class="shead__num mono">01</span>
+          <h2 class="shead__title">WHO AM I</h2>
+          <span class="shead__tag mono">// THE OPERATOR</span>
+        </header>
+
+        <div class="about">
+          <div class="about__copy">
+            <p class="about__lead" data-reveal>I'm <strong>Sagar Kumar Jha</strong> — 19, B.Tech AI & ML at ADGIPS Delhi (GGSIPU), 2025 batch, currently in Semester 3. A solo builder based in Faridabad who ships: Django products with real booking flows, scikit-learn models that answer in under a second, and hardware-grade discipline about it.</p>
+            <p data-reveal>Everything here was designed, built and deployed end-to-end by one pair of hands — mine. I make knowledge others don't have by taking an idea from a blank file to a deployed product, learning every layer on the way.</p>
+            <blockquote class="about__quote" data-reveal>
+              <p>"Jack of all trades, master of none — but oftentimes better than a master of one."</p>
+              <cite class="mono">— how I work</cite>
+            </blockquote>
+
+            <div class="targets" data-reveal>
+              <h3 class="mono targets__label">2026 → 2027 TARGETS</h3>
+              <ul class="targets__list">
+                <li><span class="mono targets__num">G01</span> Paid IT internship — <strong>target: end of Semester 4</strong></li>
+                <li><span class="mono targets__num">G02</span> Smart India Hackathon</li>
+                <li><span class="mono targets__num">G03</span> GSoC 2027 — <em>Django / NumPy / scikit-learn</em></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="facts" data-reveal>
+            <dl>
+              <div class="facts__row"><dt class="mono">Age</dt><dd>19</dd></div>
+              <div class="facts__row"><dt class="mono">Program</dt><dd>B.Tech AI & ML</dd></div>
+              <div class="facts__row"><dt class="mono">Institute</dt><dd>ADGIPS Delhi (GGSIPU)</dd></div>
+              <div class="facts__row"><dt class="mono">Batch</dt><dd>2025 · Semester 3</dd></div>
+              <div class="facts__row"><dt class="mono">Based in</dt><dd>Faridabad, Haryana, India</dd></div>
+              <div class="facts__row"><dt class="mono">Languages</dt><dd>Hindi / English</dd></div>
+              <div class="facts__row facts__row--hi"><dt class="mono">Status</dt><dd>Open to paid IT internships</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 02 STACK ─────────────────────────────────────── -->
+    <section class="section" id="stack">
+      <div class="container">
+        <header class="shead" data-reveal>
+          <span class="shead__ghost" aria-hidden="true">02</span>
+          <span class="shead__num mono">02</span>
+          <h2 class="shead__title">WHAT I DO</h2>
+          <span class="shead__tag mono">// SKILL LAB — SELECT A TRACK</span>
+        </header>
+
+        <div class="lab" data-reveal>
+          <div class="lab__side">
+            <p class="mono lab__side-label">▸ SELECT A TRACK</p>
+            <div class="lab__tracks">
+              <button type="button" class="fcard" style="--fa:var(--accent)" data-track="stack" aria-pressed="true">
+                <img src="https://cdn.simpleicons.org/django" alt="" loading="lazy">
+                <span class="fcard__txt">
+                  <span class="fcard__name">Full-Stack</span>
+                  <span class="fcard__meta mono">1 live URL · django</span>
+                </span>
+              </button>
+              <button type="button" class="fcard" style="--fa:var(--c-cyan)" data-track="ml" aria-pressed="false">
+                <img src="https://cdn.simpleicons.org/scikitlearn" alt="" loading="lazy">
+                <span class="fcard__txt">
+                  <span class="fcard__name">Machine Learning</span>
+                  <span class="fcard__meta mono">predictions &lt; 1s</span>
+                </span>
+              </button>
+              <button type="button" class="fcard" style="--fa:var(--c-violet)" data-track="data" aria-pressed="false">
+                <img src="https://cdn.simpleicons.org/pandas" alt="" loading="lazy">
+                <span class="fcard__txt">
+                  <span class="fcard__name">Data &amp; Analytics</span>
+                  <span class="fcard__meta mono">dashboards · eda</span>
+                </span>
+              </button>
+              <button type="button" class="fcard" style="--fa:var(--c-orange)" data-track="systems" aria-pressed="false">
+                <img src="https://cdn.simpleicons.org/git" alt="" loading="lazy">
+                <span class="fcard__txt">
+                  <span class="fcard__name">Systems &amp; Tools</span>
+                  <span class="fcard__meta mono">git · docker · c</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lab__center" id="labCenter" data-accent="stack">
+            <div class="lab__floats" aria-hidden="true" id="labFloats">
+              <img class="lf" style="--j:0" src="https://cdn.simpleicons.org/django" alt="">
+              <img class="lf" style="--j:1" src="https://cdn.simpleicons.org/html5" alt="">
+              <img class="lf" style="--j:2" src="https://cdn.simpleicons.org/css3" alt="">
+            </div>
+            <span class="mono lab__tag" id="labTag">// TRACK_01 — FULL-STACK</span>
+            <h3 class="lab__title" id="labTitle">DJANGO PRODUCTS</h3>
+            <p class="lab__desc" id="labDesc">End-to-end web products — auth, booking flows, dashboards and OAuth — designed, built and shipped to live URLs by one pair of hands.</p>
+            <div class="lab__ings" id="labIngs">
+              <span class="ing" style="--i:0"><img src="https://cdn.simpleicons.org/django" alt="" loading="lazy">django 4.2</span>
+              <span class="ing" style="--i:1"><img src="https://cdn.simpleicons.org/html5" alt="" loading="lazy">html</span>
+              <span class="ing" style="--i:2"><img src="https://cdn.simpleicons.org/css3" alt="" loading="lazy">css</span>
+              <span class="ing" style="--i:3"><img src="https://cdn.simpleicons.org/javascript" alt="" loading="lazy">vanilla js</span>
+            </div>
+            <div class="lab__proof">
+              <p class="mono lab__proof-label">▸ SHIPPED PROOF</p>
+              <ul class="mono lab__proof-list" id="labProof">
+                <li style="--i:0">HireMate — gig marketplace, live on PythonAnywhere</li>
+                <li style="--i:1">MediTriage — RandomForest served through Django</li>
+                <li style="--i:2">Deploy configs ready for Railway / Render</li>
+              </ul>
+            </div>
+            <div class="sr" aria-live="polite" id="labStatus"></div>
+          </div>
+        </div>
+
+        <div class="board" data-reveal>
+          <div class="board__col board__col--done">
+            <h3 class="mono board__label">▸ MASTERED</h3>
+            <div class="inv__chips">
+              <span class="chip chip--done"><img class="chip__ico" src="https://cdn.simpleicons.org/django" alt="" loading="lazy">Django</span>
+              <span class="chip chip--done">SQL</span>
+              <span class="chip chip--done"><img class="chip__ico" src="https://cdn.simpleicons.org/pytorch" alt="" loading="lazy">Deep Learning</span>
+            </div>
+          </div>
+          <div class="board__col board__col--done board__col--wide">
+            <h3 class="mono board__label">▸ ALL BOARD ITEMS CLEARED</h3>
+            <div class="inv__chips">
+              <span class="chip chip--done"><img class="chip__ico" src="https://cdn.simpleicons.org/react" alt="" loading="lazy">React.js</span>
+              <span class="chip chip--done"><img class="chip__ico" src="https://cdn.simpleicons.org/fastapi" alt="" loading="lazy">FastAPI</span>
+              <span class="chip chip--done"><img class="chip__ico" src="https://cdn.simpleicons.org/postgresql" alt="" loading="lazy">PostgreSQL</span>
+              <span class="chip chip--done"><img class="chip__ico" src="https://cdn.simpleicons.org/tensorflow" alt="" loading="lazy">TensorFlow</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 03 WORK ──────────────────────────────────────── -->
+    <section class="section" id="work">
+      <div class="container">
+        <header class="shead" data-reveal>
+          <span class="shead__ghost" aria-hidden="true">03</span>
+          <span class="shead__num mono">03</span>
+          <h2 class="shead__title">SELECTED WORK</h2>
+          <span class="shead__tag mono">// 02 SHIPPED · 00 unfinished</span>
+        </header>
+
+        <!-- HireMate -->
+        <article class="project" data-reveal>
+          <header class="project__head">
+            <span class="project__num mono">001</span>
+            <div class="project__titlewrap">
+              <h3 class="project__title">HireMate</h3>
+              <p class="project__tagline">Connecting communities through trusted service professionals</p>
+            </div>
+            <div class="project__links">
+              <a class="btn btn--solid btn--sm" href="https://sagar-coder29.pythonanywhere.com" target="_blank" rel="noreferrer">Live
+                <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12L12 4M6 4h6v6"/></svg>
+              </a>
+              <a class="btn btn--ghost btn--sm" href="https://github.com/sagar-coder29/Hiremate" target="_blank" rel="noreferrer">Repo
+                <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12L12 4M6 4h6v6"/></svg>
+              </a>
+            </div>
+          </header>
+
+          <div class="project__grid">
+            <div class="project__col">
+              <h4 class="mono project__label">THE BUILD</h4>
+              <p>Django gig-worker marketplace where customers book verified workers — electricians, plumbers, carpenters, painters, cleaners, mechanics, gardeners and AC repair.</p>
+            </div>
+            <div class="project__col">
+              <h4 class="mono project__label">FEATURES</h4>
+              <ul class="project__feat">
+                <li>Dual-role registration (customer / worker) + Google OAuth</li>
+                <li>Worker discovery with service-type filtering</li>
+                <li>Single-page booking, filtered by worker specialty</li>
+                <li>Leaflet.js + OpenStreetMap location picker — use-my-location, saved addresses</li>
+                <li>Price calculator with platform fee · pay-after-service</li>
+                <li>1–5 star ratings & reviews · up to 3 preferred time slots · click-to-call</li>
+              </ul>
+            </div>
+            <div class="project__col">
+              <h4 class="mono project__label">DASHBOARD</h4>
+              <p>Chart.js analytics: service distribution, bookings month-over-month across years, customer satisfaction — with animated live counters.</p>
+              <h4 class="mono project__label project__label--gap">STACK</h4>
+              <ul class="tags mono">
+                <li>django 4.2</li><li>sqlite → postgresql</li><li>chart.js</li><li>leaflet.js</li><li>html/css/js</li>
+              </ul>
+              <p class="project__note mono">DEPLOY — pythonanywhere · railway · render configs · status: deployment-ready, postgres migration pending · built solo with an AI pair (OpenCode), credited in the readme</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- MediTriage -->
+        <article class="project" data-reveal>
+          <header class="project__head">
+            <span class="project__num mono">002</span>
+            <div class="project__titlewrap">
+              <h3 class="project__title">MediTriage</h3>
+              <p class="project__tagline">AI symptom-based triage — CODE 1 Hackathon 2026 · team Scammers</p>
+            </div>
+            <div class="project__links">
+              <a class="btn btn--ghost btn--sm" href="https://github.com/sagar-coder29/Meditriage" target="_blank" rel="noreferrer">Repo
+                <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12L12 4M6 4h6v6"/></svg>
+              </a>
+            </div>
+          </header>
+
+          <div class="project__grid">
+            <div class="project__col">
+              <h4 class="mono project__label">THE MODEL</h4>
+              <p>Pick up to <strong>17 symptoms</strong> from a searchable list of <strong>130</strong> — get a predicted disease with description and recommended precautions. Results in under a second.</p>
+              <p class="project__small">scikit-learn RandomForest trained on a Kaggle dataset — <strong>4,920 samples · 41 diseases</strong> — exported with Joblib and served through Django. Nothing about the user is stored.</p>
+            </div>
+            <div class="project__col">
+              <h4 class="mono project__label">FEATURES</h4>
+              <ul class="project__feat">
+                <li>Live symptom search with removable tags</li>
+                <li>Dark-theme animated UI, fully responsive</li>
+                <li>Prediction + description + precautions, under a second</li>
+                <li>No user data collected</li>
+              </ul>
+              <h4 class="mono project__label project__label--gap">STACK</h4>
+              <ul class="tags mono">
+                <li>python</li><li>scikit-learn</li><li>pandas</li><li>django 6.0</li><li>vanilla js</li><li>sqlite</li>
+              </ul>
+            </div>
+            <div class="project__col">
+              <h4 class="mono project__label">ROADMAP — PLANNED ONLY</h4>
+              <ul class="tags tags--dashed mono">
+                <li>medical report reader</li><li>hospital finder</li><li>voice input</li><li>hindi / regional languages</li><li>severity scoring</li>
+              </ul>
+              <p class="project__note mono">⚠ EDUCATIONAL PROTOTYPE — NOT MEDICAL ADVICE</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ─── 04 STATS ─────────────────────────────────────── -->
+    <section class="section" id="stats">
+      <div class="container">
+        <header class="shead" data-reveal>
+          <span class="shead__ghost" aria-hidden="true">04</span>
+          <span class="shead__num mono">04</span>
+          <h2 class="shead__title">SIGNS OF WORK</h2>
+          <span class="shead__tag mono">// LIVE FROM GITHUB @SAGAR-CODER29</span>
+        </header>
+
+        <div class="stats">
+          <div class="stats__panel" data-reveal>
+            <img src="https://gh-readme-stats.vercel.app/api?username=sagar-coder29&show_icons=true&hide_border=true&theme=chartreuse-dark" alt="GitHub statistics for sagar-coder29" loading="lazy">
+          </div>
+          <div class="stats__panel" data-reveal>
+            <img src="https://gh-readme-stats.vercel.app/api/top-langs/?username=sagar-coder29&layout=compact&hide_border=true&theme=chartreuse-dark" alt="Most used languages of sagar-coder29" loading="lazy">
+          </div>
+          <div class="stats__panel" data-reveal>
+            <img src="https://streak-stats.demolab.com?user=sagar-coder29&hide_border=true&theme=chartreuse-dark" alt="GitHub contribution streak of sagar-coder29" loading="lazy">
+          </div>
+        </div>
+        <p class="stats__note mono" data-reveal>No vanity metrics — just proof. Images render live on every visit.</p>
+      </div>
+    </section>
+
+    <!-- ─── 06 MACHINE LOVE ──────────────────────────────── -->
+    <section class="section" id="ml-love">
+      <div class="container">
+        <header class="shead" data-reveal>
+          <span class="shead__ghost" aria-hidden="true">06</span>
+          <span class="shead__num mono">06</span>
+          <h2 class="shead__title">MACHINE LOVE</h2>
+          <span class="shead__tag mono">// loss → 0.04 · sab kuch seekh liya</span>
+        </header>
+
+        <div class="mlsec__grid">
+          <div>
+            <p class="mlsec__lead" data-reveal>I didn't just learn machine learning — I fell in <svg class="mlheart" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14 L2.6 8.2 C1 6.4 1.4 3.6 3.6 2.7 C5.4 2 7.2 2.8 8 4.4 C8.8 2.8 10.6 2 12.4 2.7 C14.6 3.6 15 6.4 13.4 8.2 Z" fill="currentColor"/></svg> with it.</p>
+            <p data-reveal>Gradient descent became my daily walk. Every epoch, every loss curve dropping lower than yesterday's — that was a heartbeat. RandomForest on a real Kaggle dataset, exported with Joblib, served through Django — predictions in under a second.</p>
+            <p data-reveal>The best part? It never felt like studying. It felt like building something alive — and watching it get better every time I pressed train. <strong>Sab kuch seekh liya.</strong></p>
+            <div class="mlsec__facts" data-reveal>
+              <ul class="tags">
+                <li>randomforest · 4,920 samples</li>
+                <li>41 diseases · results &lt; 1s</li>
+                <li>joblib → django → deployed</li>
+                <li>pytorch fundamentals ✓</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="mlsec__viz" data-reveal>
+            <svg class="nnet" viewBox="0 0 330 230" role="img" aria-label="Animated neural network with signals flowing between three layers"></svg>
+            <div class="mlterm mono" aria-hidden="true">
+              <div class="mlterm__bar"><span></span><span></span><span></span></div>
+              <p class="mlterm__line" data-lt="500"><span style="color:var(--accent)">$</span> python train.py --model forest</p>
+              <p class="mlterm__line" data-lt="1400">epoch 001 · loss 0.912</p>
+              <p class="mlterm__line" data-lt="2200">epoch 017 · loss 0.504</p>
+              <p class="mlterm__line" data-lt="3000">epoch 042 · loss 0.237</p>
+              <p class="mlterm__line" data-lt="3800">epoch 064 · loss 0.118</p>
+              <p class="mlterm__line" data-lt="4600">epoch 081 · loss 0.061</p>
+              <p class="mlterm__line mlterm__ok" data-lt="5300">✓ epoch 099 · loss 0.04 — MODEL SHIPPED</p>
+              <p class="mlterm__line mlterm__ok" data-lt="6000">✓ <em>♥ sab kuch seekh liya</em></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── MARQUEE 2 ────────────────────────────────────── -->
+    <div class="marquee marquee--rev" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>Open to work</span><i>✦</i><span>Paid IT internship</span><i>✦</i><span>Smart India Hackathon</span><i>✦</i><span>GSoC 2027</span><i>✦</i><span>Let's talk</span><i>✦</i><span>Open to work</span><i>✦</i><span>Paid IT internship</span><i>✦</i><span>Smart India Hackathon</span><i>✦</i><span>GSoC 2027</span><i>✦</i><span>Let's talk</span><i>✦</i>
+        </div>
+        <div class="marquee__group">
+          <span>Open to work</span><i>✦</i><span>Paid IT internship</span><i>✦</i><span>Smart India Hackathon</span><i>✦</i><span>GSoC 2027</span><i>✦</i><span>Let's talk</span><i>✦</i><span>Open to work</span><i>✦</i><span>Paid IT internship</span><i>✦</i><span>Smart India Hackathon</span><i>✦</i><span>GSoC 2027</span><i>✦</i><span>Let's talk</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── 05 CONTACT ───────────────────────────────────── -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <header class="shead" data-reveal>
+          <span class="shead__ghost" aria-hidden="true">05</span>
+          <span class="shead__num mono">05</span>
+          <h2 class="shead__title">LET'S TALK</h2>
+          <span class="shead__tag mono">// INBOX OPEN</span>
+        </header>
+
+        <div class="contact" data-reveal>
+          <p class="contact__lead">"If you've got something exciting on your plate and think I can add value, let's talk."</p>
+          <a class="contact__mail" href="mailto:sagarkumarj446@gmail.com">sagarkumarj446@gmail.com
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 18L18 6M9 6h9v9"/></svg>
+          </a>
+          <div class="contact__row">
+            <a class="btn btn--solid" href="https://github.com/sagar-coder29" target="_blank" rel="noreferrer">GitHub
+              <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12L12 4M6 4h6v6"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="https://www.linkedin.com/in/sagar-jha-39a291420" target="_blank" rel="noreferrer">LinkedIn
+              <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12L12 4M6 4h6v6"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="https://x.com/sagarcoder29" target="_blank" rel="noreferrer">X — @sagarcoder29
+              <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12L12 4M6 4h6v6"/></svg>
+            </a>
+          </div>
+          <p class="contact__meta mono">RESPONSE — FAST · TIMEZONE — IST · FARIDABAD, IN</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="mono">© <span id="year">2025</span> SAGAR KUMAR JHA</span>
+      <span class="mono footer__mid">MADE WITH ⚡ AND LATE NIGHTS — NO TEMPLATES</span>
+      <a class="mono footer__top" href="#top">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
