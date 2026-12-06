@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+
+# Explicitly welcome major crawlers (including AI crawlers, so assistants can cite this portfolio)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://sagar-coder29.github.io/profile/sitemap.xml
