@@ -3,10 +3,23 @@
 
   /* ── 1. THEME TOGGLE ───────────────────────────────────── */
   const themeToggle = document.getElementById("themeToggle");
+  const themeIcon = document.getElementById("themeIcon");
+  const themeLabel = document.getElementById("themeLabel");
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
   const applyTheme = (theme) => {
     html.setAttribute("data-theme", theme);
+    const icon = theme === "light" ? "🌙" : "☀";
+    const label = theme === "light" ? " Dark Mode" : " Light Mode";
     if (themeToggle) {
-      themeToggle.textContent = theme === "light" ? "🌙 Dark Mode" : "☀ Light Mode";
+      if (themeIcon && themeLabel) {
+        themeIcon.textContent = icon;
+        themeLabel.textContent = label;
+      } else {
+        themeToggle.textContent = icon + label;
+      }
+    }
+    if (themeMeta) {
+      themeMeta.setAttribute("content", theme === "light" ? "#fcfcfa" : "#121417");
     }
   };
 
